@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1796796609 source:c:\users\administrator\desktop\cpp算法入门\向量类模板\main.cpp
+	<iostream>
+	<stdexcept>
+	"MyVector.h"
+	"Vector.h"
+
+1796796609 c:\users\administrator\desktop\cpp算法入门\向量类模板\myvector.h
+	<iostream>
+	<stdexcept>
+	<initializer_list>
+
+1796796609 c:\users\administrator\desktop\cpp算法入门\向量类模板\vector.h
+	<iostream>
+	<cstring>
+
